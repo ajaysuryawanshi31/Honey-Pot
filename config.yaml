@@ -1,0 +1,16 @@
+honeypot:
+  ssh_port: 2222
+  http_port: 8080
+  ftp_port: 2121
+  rdp_port: 3389
+
+alerts:
+  email: you@example.com
+  webhook_url: https://hooks.slack.com/your/webhook
+
+geo:
+  ipinfo_token: YOUR_IPINFO_TOKEN
+
+logging:
+  log_file: logs/honeypot.log
+  level: DEBUG

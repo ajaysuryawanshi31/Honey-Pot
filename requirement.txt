@@ -1,0 +1,10 @@
+paramiko
+twisted
+flask
+requests
+geoip2
+maxminddb
+pyyaml
+scapy
+colorlog
+python-dotenv
